@@ -1,0 +1,47 @@
+[
+  {
+    "id": "2000000001",
+    "username": "old_mutual",
+    "displayName": "Old Mutual",
+    "bio": "Followed back in 2015. Still posts monthly.",
+    "createdAt": "2012-01-09T08:00:00Z",
+    "followersCount": 980,
+    "followingCount": 510,
+    "postCount": 4400,
+    "verified": false,
+    "protected": false,
+    "relationship": { "followsMe": true, "followedByMe": true, "mutual": true },
+    "source": "manual",
+    "capturedAt": "2026-04-26T09:00:00Z"
+  },
+  {
+    "id": "2000000002",
+    "username": "dead_account",
+    "displayName": "Dead Account",
+    "bio": "Last post 2019.",
+    "createdAt": "2013-04-01T08:00:00Z",
+    "followersCount": 220,
+    "followingCount": 412,
+    "postCount": 320,
+    "verified": false,
+    "protected": false,
+    "relationship": { "followsMe": false, "followedByMe": true, "mutual": false },
+    "source": "manual",
+    "capturedAt": "2026-04-26T09:00:00Z"
+  },
+  {
+    "id": "2000000003",
+    "username": "growth_hack_bro",
+    "displayName": "Growth Tips Daily",
+    "bio": "DM for shoutouts. Follow for follow.",
+    "createdAt": "2025-12-01T08:00:00Z",
+    "followersCount": 1820,
+    "followingCount": 7400,
+    "postCount": 1200,
+    "verified": false,
+    "protected": false,
+    "relationship": { "followsMe": false, "followedByMe": true, "mutual": false },
+    "source": "manual",
+    "capturedAt": "2026-04-26T09:00:00Z"
+  }
+]
