@@ -6,7 +6,7 @@
 
 [![Status](https://img.shields.io/badge/status-pre--v1-orange)](#)
 [![Tests](https://img.shields.io/badge/tests-143%20passing-brightgreen)](#)
-[![License](https://img.shields.io/badge/license-TBD-lightgrey)](#license)
+[![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
 > **Status:** pre-v1, in active development. The defaults assume the free workflow; the X API integration is hidden behind an "Advanced" disclosure.
 
@@ -127,4 +127,4 @@ pnpm build
 
 ## License
 
-TBD before public release.
+[MIT](LICENSE) © 2026 Mei. Use it, fork it, ship it.
