@@ -346,6 +346,26 @@ body {
   font-size: 0.85rem;
 }
 
+.mei-claim {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin: 0 0 1rem;
+  padding: 0.75rem 1rem;
+  background: var(--color-likely-real-bg);
+  border: 1px solid var(--color-likely-real);
+  border-radius: var(--radius);
+  color: var(--color-likely-real);
+  font-size: 0.9rem;
+}
+
+.mei-claim a {
+  color: inherit;
+  font-weight: 600;
+}
+
 .toolbar {
   background: var(--color-surface);
   border: 1px solid var(--color-border);

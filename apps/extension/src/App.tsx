@@ -86,12 +86,32 @@ function filterRow(row: ScoredRow, filter: FilterMode): boolean {
   }
 }
 
+// Mei Terminal experiment quest. Visitors who arrive from meiterminal.io's
+// Experimentation Zone (?from=meiterminal) get a link back to claim Embers once
+// they have scored accounts. Only this flag is stored; no audit data leaves
+// the browser.
+const MEI_FLAG = 'xray:from-meiterminal';
+const MEI_CLAIM_URL = 'https://meiterminal.io/experiments?claim=xray_audit';
+
+function readMeiFlag(): boolean {
+  try {
+    if (new URLSearchParams(window.location.search).get('from') === 'meiterminal') {
+      sessionStorage.setItem(MEI_FLAG, '1');
+      return true;
+    }
+    return sessionStorage.getItem(MEI_FLAG) === '1';
+  } catch {
+    return false;
+  }
+}
+
 function defaultDecision(userId: string, now: Date): ReviewDecision {
   return { userId, decision: 'unknown', updatedAt: now.toISOString() };
 }
 
 export function App(): ReactElement {
   const [storage, setStorage] = useState<XRayStorage | null>(null);
+  const [fromMei] = useState(readMeiFlag);
   const [status, setStatus] = useState<AppStatus>('init');
   const [openError, setOpenError] = useState<string | undefined>(undefined);
 
@@ -593,6 +613,13 @@ export function App(): ReactElement {
         <h1>X-Ray</h1>
         <p className="app-subtitle">See through your X followers. All data stays in your browser.</p>
       </header>
+
+      {fromMei && scores.size > 0 ? (
+        <div className="mei-claim">
+          <span>Audit done. You finished the X-Ray quest on Mei Terminal.</span>
+          <a href={MEI_CLAIM_URL}>Claim 3 Embers →</a>
+        </div>
+      ) : null}
 
       {status === 'init' ? (
         <div className="empty-state">
